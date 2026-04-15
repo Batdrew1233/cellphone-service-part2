@@ -62,6 +62,24 @@ public class CellPhoneService {
         display(cellPhone1);
         display(cellPhone2);
 
+        //Space
+        System.out.println("\n");
+
+        //Call dial
+        cellPhone1.dial("855-555-2222");
+
+        //Space
+        System.out.println("\n");
+
+        //Phone 1 dial phone 2
+        cellPhone1.dial(cellPhone2.getPhoneNumber());
+
+        //Space
+        System.out.println("\n");
+
+        //Phone 2 dial Phone 1
+        cellPhone2.dial(cellPhone1.getPhoneNumber());
+
         // Close the scanner
         scanner.close();
 
@@ -95,8 +113,6 @@ public class CellPhoneService {
         System.out.println("Phone Number: " + cellPhone1.getPhoneNumber());
         System.out.println("Owner: " + cellPhone1.getOwner());
 
-        //Call dial
-        cellPhone1.dial("855-555-2222");
     }
 
 
